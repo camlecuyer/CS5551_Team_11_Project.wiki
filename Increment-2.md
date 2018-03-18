@@ -41,14 +41,14 @@ Our application will be be different from others, in that, it will allow users t
 * Each team member submitted what they had completed and the APIs/services they used
 * Ruthvic created some of the UML diagrams and Mock ups, Cameron created other Mock Ups
 
-     ## 1. Existing Services/REST API
-     * https://www.faceplusplus.com/body-outlining/#demo
-     * https://www.betafaceapi.com/wpa/
-     * https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
-     * Google Network Framework - Volley for Android
-     * Indix Product Search API
+## 1. Existing Services/REST API
+* https://www.faceplusplus.com/body-outlining/#demo
+* https://www.betafaceapi.com/wpa/
+* https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
+* Google Network Framework - Volley for Android
+* Indix Product Search API
 
-     ## 2. Detail Design of Features:
+## 2. Detail Design of Features:
 ### UI Mockups
 These Mock Ups were created by Cameron early in Increment 2, the pages in order are: login, face and BMI activity, search activity, body activity, and results activity
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Wire%20Frames%20-%20Inc%201.png)
