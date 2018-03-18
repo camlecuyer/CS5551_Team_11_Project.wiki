@@ -68,19 +68,19 @@ This is the class diagram created during Increment 1
 This is the sequence diagram for using our app, created during Increment 1
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/Shopping_seq.jpg)
 
-     ## 3. Testing
+## 3. Testing
      * Sneha:
      * Ruthvic:
      * Navya:
      * Cameron:
 
-     ## 4. Deployment
+## 4. Deployment
      * Sneha:
      * Ruthvic:
      * Navya:
      * Cameron:
 
-     ## 5. Project Management
+## 5. Project Management
      * **Work Completed**
      * Sneha:
      * Ruthvic:
