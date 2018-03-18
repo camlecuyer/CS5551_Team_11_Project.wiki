@@ -5,24 +5,23 @@
 * Ruthvic Punyamurtula – Class ID: 30
 * https://github.com/camlecuyer/CS5551_Team_11_Project 
 
-2. Project Goal:
-Motivation: 
-To develop an augmented reality application to assist users when shopping for clothing.
+# 2. Project Goal:
+## Motivation: 
+Develop an application that makes use of augmented reality to assist user with shopping for furniture.
 
-Significance:
-Our application will be different from others in that in will an augmented reality mode to allow a person to "try on clothing" before buying.
+## Significance:
+Our application will be be different from others, in that, it will allow users to select items, not just use pre-built models.
 
-Objectives:
-•	Develop an application that assists users who want to shop for clothing
-•	Integrate social media to allow suggestions from the user’s friends
-•	Integrate gamification features into the application to increase user involvement and retention
-•	Integrate machine learning into the software for image recognition, speech recognition, and intelligent searching
+## Objectives:
+* Develop a mobile application that can assist users shopping for furniture
+* Integrate social media, like Twitter, to gather suggestions from trending brands, or friend recommendations
+* Introduce gamification features into the app to improve user retention and interaction
 
-System Features:
-•	Developed for the Android operating system
-•	Clean and friendly UI
-•	Integrated unobtrusive social media features
-•	Integrated augmented reality features to give the user virtual access to clothing
+## System Features:
+* Developed for mobile operating systems, i.e. Android
+* A clean and user friendly UI
+* Unobtrusive integration of social media interactions
+* Augmented reality integration to allow the user to virtually see furniture
 1.	One feature may allow the user to change the color of clothing
 2.	The user will also be able to specify their preferences
 3.	The user will be shown results fitting to their body shape
