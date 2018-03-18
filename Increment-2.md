@@ -81,7 +81,7 @@ Navya:
 Cameron:  
 
 ## 5. Project Management
-* **Work Completed**  
+### **Work Completed**  
 Sneha:  
 Ruthvic:  
 Navya:  
@@ -91,7 +91,7 @@ Cameron:
 * Implemented selecting an item
 * Implemented displaying results
 * Found an API for searching for clothing, that can also search for furniture
-* **Work to be Completed**  
+### **Work to be Completed**  
 Sneha:  
 Ruthvic:  
 Navya:  
