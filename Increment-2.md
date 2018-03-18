@@ -81,16 +81,16 @@ This is the sequence diagram for using our app, created during Increment 1
      * Cameron:
 
 ## 5. Project Management
-     * **Work Completed**
-     * Sneha:
-     * Ruthvic:
-     * Navya:
-     * Cameron:
-     * **Work to be Completed**
-     * Sneha:
-     * Ruthvic:
-     * Navya:
-     * Cameron:
+* **Work Completed**
+* Sneha:
+* Ruthvic:
+* Navya:
+* Cameron:
+* **Work to be Completed**
+* Sneha:
+* Ruthvic:
+* Navya:
+* Cameron:
 
 # 5. Bibliography
 * Amazon Shopping app: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en
