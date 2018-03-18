@@ -35,3 +35,20 @@ Our application will be be different from others, in that, it will allow users t
 * Amazon Shopping: Using a mobile device's camera, the app can identify what is being viewed
 * IKEA Place: Allows viewing of IKEA furniture using augmented reality
 
+# 3. Project Plan
+
+# 4. Increment 2 Report
+
+# 5. Bibliography
+* Amazon Shopping app: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en
+* IKEA Place: https://itunes.apple.com/us/app/ikea-place/id1279244498?mt=8
+* IBM Watson: https://www.ibm.com/watson/products-services/
+* Vuforia: https://library.vuforia.com/api
+* ARToolKit: https://www.artoolkit.org/documentation/
+* MaxST: https://developer.maxst.com/
+* Amazon API: https://docs.aws.amazon.com/AWSECommerceService/latest/DG/Welcome.html
+* Target API: https://developer.target.com/
+* Walmart API: https://developer.walmartlabs.com/
+* Google Speech-to-Text: https://weston.ruter.net/2009/12/12/google-tts/
+* Indix API: https://developer.indix.com/docs
+* Google Volley: https://developer.android.com/training/volley/index.html
