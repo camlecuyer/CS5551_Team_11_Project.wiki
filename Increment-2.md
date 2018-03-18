@@ -22,18 +22,16 @@ Our application will be be different from others, in that, it will allow users t
 * A clean and user friendly UI
 * Unobtrusive integration of social media interactions
 * Augmented reality integration to allow the user to virtually see furniture
-1.	One feature may allow the user to change the color of clothing
-2.	The user will also be able to specify their preferences
-3.	The user will be shown results fitting to their body shape
-•	Integrated searching of retail stores using available APIs
-1.	Searching through retail stores will allow users to find similar objects to what they select.
-2.	They will be able to find the location and price of the what they want to buy
-•	Integrated image recognition will be used to determine the clothing parameters
-•	Access to Speech-to-Text features for user’s who have trouble with a smart phone’s keyboard, poor eyesight, or who do not like typing
-•	Gamification features to keep the user returning to the application
-•	If time allows, integrated deals/coupons into the search mechanism to allow for better pricing options
+1. Ability to change furniture color, time permitting
+* Searching online retail services using APIs
+1. By searching retail store services, the user can select what they like, and the system can return suggestions related to that item
+2. The user will be able get the location, price, and details of the what they want to buy, if the APIs give the information
+* Image recognition will allow the system to analyze an image to determine the shape and color
+* Speech-to-Text features for more options for searching, time permitting
+* Gamification features to interact more with users
+* Access to deals/coupons for better pricing, if time allows
 
+## Related Work:
+* Amazon Shopping: Using a mobile device's camera, the app can identify what is being viewed
+* IKEA Place: Allows viewing of IKEA furniture using augmented reality
 
-
-Related Work:
-•	Amazon Shopping: Product recognition that uses the camera on a smart phone, and it can do product search
