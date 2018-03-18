@@ -1,9 +1,9 @@
 # 1. Team members:
 * Cameron L’Ecuyer – Class ID: 17 (Team Leader)
 * Sneha Mishra – Class ID: 21
-*Navya Pillala – Class ID: 26
-*Ruthvic Punyamurtula – Class ID: 30
-*https://github.com/camlecuyer/CS5551_Team_11_Project 
+* Navya Pillala – Class ID: 26
+* Ruthvic Punyamurtula – Class ID: 30
+* https://github.com/camlecuyer/CS5551_Team_11_Project 
 
 2. Project Goal:
 Motivation: 
