@@ -49,7 +49,7 @@ Our application will be be different from others, in that, it will allow users t
      * Indix Product Search API
 
      ## 2. Detail Design of Features:
-     ### UI Mockups
+### UI Mockups
 These Mock Ups were created by Cameron early in Increment 2, the pages in order are: login, face and BMI activity, search activity, body activity, and results activity
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Wire%20Frames%20-%20Inc%201.png)
 
@@ -60,7 +60,7 @@ This image shows what the favorites page may have looked like
 This image shows what the graphs created using social media data may look like
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Stats.JPG)
 
-     ### UML
+### UML
 These were both created by Ruthvic
 This is the class diagram created during Increment 1
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/shopping_class.jpg)
