@@ -69,28 +69,28 @@ This is the sequence diagram for using our app, created during Increment 1
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/Shopping_seq.jpg)
 
      ## 3. Testing
-          * Sneha:
-          * Ruthvic:
-          * Navya:
-          * Cameron:
+     * Sneha:
+     * Ruthvic:
+     * Navya:
+     * Cameron:
 
      ## 4. Deployment
-          * Sneha:
-          * Ruthvic:
-          * Navya:
-          * Cameron:
+     * Sneha:
+     * Ruthvic:
+     * Navya:
+     * Cameron:
 
      ## 5. Project Management
-          * Work Completed
-               * Sneha:
-               * Ruthvic:
-               * Navya:
-               * Cameron:
-          * Work to be Completed
-               * Sneha:
-               * Ruthvic:
-               * Navya:
-               * Cameron:
+     * **Work Completed**
+     * Sneha:
+     * Ruthvic:
+     * Navya:
+     * Cameron:
+     * **Work to be Completed**
+     * Sneha:
+     * Ruthvic:
+     * Navya:
+     * Cameron:
 
 # 5. Bibliography
 * Amazon Shopping app: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en
