@@ -81,12 +81,12 @@ Navya:
 Cameron:  
 
 ## 5. Project Management
-**Work Completed**
+* **Work Completed**
 Sneha:  
 Ruthvic:  
 Navya:  
 Cameron:  
-**Work to be Completed**
+* **Work to be Completed**
 Sneha:  
 Ruthvic:  
 Navya:  
