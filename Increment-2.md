@@ -86,11 +86,17 @@ Sneha:
 Ruthvic:  
 Navya:  
 Cameron:  
+* Gathered data and created a static database
+* Implemented searching for an item by text
+* Implemented selecting an item
+* Implemented displaying results
+* Found an API for searching for clothing, that can also search for furniture
 * **Work to be Completed**  
 Sneha:  
 Ruthvic:  
 Navya:  
 Cameron:  
+* None for Increment 2
 
 # 5. Bibliography
 * Amazon Shopping app: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en
