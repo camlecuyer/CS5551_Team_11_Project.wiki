@@ -42,11 +42,11 @@ Our application will be be different from others, in that, it will allow users t
 * Ruthvic created some of the UML diagrams and Mock ups, Cameron created other Mock Ups
 
      ## 1. Existing Services/REST API
-          * https://www.faceplusplus.com/body-outlining/#demo
-          * https://www.betafaceapi.com/wpa/
-          * https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
-          * Google Network Framework - Volley for Android
-          * Indix Product Search API
+     * https://www.faceplusplus.com/body-outlining/#demo
+     * https://www.betafaceapi.com/wpa/
+     * https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
+     * Google Network Framework - Volley for Android
+     * Indix Product Search API
 
      ## 2. Detail Design of Features:
      ### UI Mockups
