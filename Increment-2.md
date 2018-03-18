@@ -22,10 +22,10 @@ Our application will be be different from others, in that, it will allow users t
 * A clean and user friendly UI
 * Unobtrusive integration of social media interactions
 * Augmented reality integration to allow the user to virtually see furniture
-1. Ability to change furniture color, time permitting
+     1. Ability to change furniture color, time permitting
 * Searching online retail services using APIs
-1. By searching retail store services, the user can select what they like, and the system can return suggestions related to that item
-2. The user will be able get the location, price, and details of the what they want to buy, if the APIs give the information
+     1. By searching retail store services, the user can select what they like, and the system can return suggestions related to that item
+     2. The user will be able get the location, price, and details of the what they want to buy, if the APIs give the information
 * Image recognition will allow the system to analyze an image to determine the shape and color
 * Speech-to-Text features for more options for searching, time permitting
 * Gamification features to interact more with users
