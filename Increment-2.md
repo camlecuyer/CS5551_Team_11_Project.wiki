@@ -38,6 +38,35 @@ Our application will be be different from others, in that, it will allow users t
 # 3. Project Plan
 
 # 4. Increment 2 Report
+* Each team member submitted what they had completed and the APIs/services they used
+* Ruthvic created some of the UML diagrams and Mock ups, Cameron created other Mock Ups
+
+     1. Existing Services/REST API
+     * https://www.faceplusplus.com/body-outlining/#demo
+     * https://www.betafaceapi.com/wpa/
+     * https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
+     * Google Network Framework - Volley for Android
+     * Indix Product Search API
+
+     2. Detail Design of Features:
+     UI Mockups
+These Mock Ups were created by Cameron early in Increment 2, the pages in order are: login, face and BMI activity, search activity, body activity, and results activity
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Wire%20Frames%20-%20Inc%201.png)
+
+These Mock Ups were created by Ruthvic during Increment 1
+This image shows what the favorites page may have looked like
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/My_Favourites.JPG)
+
+This image shows what the graphs created using social media data may look like
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Stats.JPG)
+
+     UML
+These were both created by Ruthvic
+This is the class diagram created during Increment 1
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/shopping_class.jpg)
+
+This is the sequence diagram for using our app, created during Increment 1
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/Shopping_seq.jpg)
 
 # 5. Bibliography
 * Amazon Shopping app: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en
