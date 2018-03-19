@@ -87,16 +87,18 @@ This is the sequence diagram for using our app, created during Increment 1
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/Shopping_seq.jpg)
 
 ## 3. Testing
-Sneha:  Unit testing done to test the basic functionality of the image recognition Activity. Screenshots below indicate the activity transition.   
+### Sneha:   
+Unit testing done to test the basic functionality of the image recognition Activity. Screenshots below indicate the activity transition.    
+
 Demo Login Page created to test successful Activity transition.  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/DemoLoginPage.png)
 
 Home Page for the Image activity. Here the different buttons are used for different feature implementation.   
-The back and skip is to allow user to move back to the login page or to skip the current image recognition activity and move directly to the shopping page.  
-The capture button allows user to click a picture for image analysis.  
-The select button allows user to select a pre-clicked image from the gallery.  
-The analyze button will analyze the selected image using the Microsoft cognitive api.  
-The shop button allows user to use the analysis in shopping.  
+* The back and skip is to allow user to move back to the login page or to skip the current image recognition activity and move directly to the shopping page.  
+* The capture button allows user to click a picture for image analysis.  
+* The select button allows user to select a pre-clicked image from the gallery.  
+* The analyze button will analyze the selected image using the Microsoft cognitive api.  
+* The shop button allows user to use the analysis in shopping.  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/ImageActivityPage.png)  
 
 Ruthvic:  
@@ -109,7 +111,7 @@ This is a screenshot of the same test, but of the test succeeding
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Success.jpg)
 
 ## 4. Deployment
-Sneha:  Did not deploy. Hardware not available. Deployed on the emulator provided by android studio. Results are as shown in the screenshot below.  
+### Sneha:  Hardware not available. Deployed on the emulator provided by android studio. Results are as shown in the screenshot below.  
 
 Image showing taking a picture.
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/captureImage.png)
