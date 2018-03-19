@@ -90,7 +90,7 @@ Sneha:
 Ruthvic:  
 Navya:  
 Cameron:  
-This is a screenshot of testing being done, and failing, on the static database
+This is a screenshot of testing being done, and failing, on the static database's getItem function
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Fail.jpg)
 
 This is a screenshot of the same test, but of the test succeeding
@@ -101,7 +101,7 @@ Sneha:
 Ruthvic:  
 Navya:  
 Cameron:  
-This is screenshot of the shopping activity, which will allow the user to enter in a search term, and then sort it if they choose to
+This is screenshot of the shopping activity, which will allow the user to enter in a search term, and then sort it if they choose to  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20on%20start.jpg)
 
 This is a screenshot taken after searching for a piece of clothing
