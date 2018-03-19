@@ -111,7 +111,8 @@ This is a screenshot of the same test, but of the test succeeding
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Success.jpg)
 
 ## 4. Deployment
-### Sneha:  Hardware not available. Deployed on the emulator provided by android studio. Results are as shown in the screenshot below.  
+### Sneha:  
+Hardware not available. Deployed on the emulator provided by android studio. Results are as shown in the screenshot below.  
 
 Image showing taking a picture.
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/captureImage.png)
@@ -143,7 +144,8 @@ This shows the results after sorting by price
 
 ## 5. Project Management
 ### **Work Completed**  
-Sneha:  Currently the User can:
+### Sneha:  
+Currently the User can:
 1. Move to the previous Activity
 1. Skip the Image recognition activity to directly go to shopping page.
 1. Take a picture for the image analysis
