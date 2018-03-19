@@ -36,6 +36,23 @@ Our application will be be different from others, in that, it will allow users t
 * IKEA Place: Allows viewing of IKEA furniture using augmented reality
 
 # 3. Project Plan
+These are the boards close to the end of increment 2, new issues were added recently that have yet to be moved, and the increment 3 issues, have not been moved to active yet
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Boards.jpg)
+
+This is the burndown chart at about 3:30 PM on March 19
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Burndown%20Chart.jpg)
+
+This is a screenshot of the closed issues at about 3:30 PM on March 19
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Completed%20Issues.jpg)
+
+This is a screenshot of the open issues at about 3:30 PM on March 19
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Issues.jpg)
+
+This is a user story for displaying search results
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20User%20story%201.jpg)
+
+This is the burndown chart for Milestone 3
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%203%20Burndown%20Chart.jpg)
 
 # 4. Increment 2 Report
 * Each team member submitted what they had completed and the APIs/services they used
@@ -73,12 +90,28 @@ Sneha:
 Ruthvic:  
 Navya:  
 Cameron:  
+This is a screenshot of testing being done, and failing, on the static database
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Fail.jpg)
+
+This is a screenshot of the same test, but of the test succeeding
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Success.jpg)
 
 ## 4. Deployment
 Sneha:  
 Ruthvic:  
 Navya:  
 Cameron:  
+This is screenshot of the shopping activity, which will allow the user to enter in a search term, and then sort it if they choose to
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20on%20start.jpg)
+
+This is a screenshot taken after searching for a piece of clothing
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20after%20search.jpg)
+
+This screenshot shows the results after sorting by name
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20after%20name%20sort.jpg)
+
+This shows the results after sorting by price
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20after%20price%20sort.jpg)
 
 ## 5. Project Management
 ### **Work Completed**  
