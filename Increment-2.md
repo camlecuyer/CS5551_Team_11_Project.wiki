@@ -62,6 +62,7 @@ This is the burndown chart for Milestone 3
 * https://www.faceplusplus.com/body-outlining/#demo
 * https://www.betafaceapi.com/wpa/
 * https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
+* https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
 * Google Network Framework - Volley for Android
 * Indix Product Search API
 
@@ -86,7 +87,8 @@ This is the sequence diagram for using our app, created during Increment 1
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/Shopping_seq.jpg)
 
 ## 3. Testing
-Sneha:  
+Sneha:  Unit testing done to test the basic functionality of the image recognition Activity. Screenshots below indicate the activity transition.
+
 Ruthvic:  
 Navya:  
 Cameron:  
@@ -97,7 +99,8 @@ This is a screenshot of the same test, but of the test succeeding
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Success.jpg)
 
 ## 4. Deployment
-Sneha:  
+Sneha:  Did not deploy. Hardware not available. Deployed on the emulator provided by android studio. Results are as shown in the screenshot below.
+
 Ruthvic:  
 Navya:  
 Cameron:  
@@ -115,7 +118,13 @@ This shows the results after sorting by price
 
 ## 5. Project Management
 ### **Work Completed**  
-Sneha:  
+Sneha:  Currently the User can:
+1. Move to the previous Activity
+1. Skip the Image recognition activity to directly go to shopping page.
+1. Take a picture for the image analysis
+1. Upload the Image from the gallery for the analysis
+1. Use the analysis to shop or move to shopping without the analysis. (In progress)
+1. Get the analysis of the selected image.
 Ruthvic:  
 Navya:  
 Cameron:  
@@ -125,7 +134,7 @@ Cameron:
 * Implemented displaying results
 * Found an API for searching for clothing, that can also search for furniture
 ### **Work to be Completed**  
-Sneha:  
+Sneha:  1. Share the image analysis data to the Shopping Activity. 2. Add User preference (if time permits).
 Ruthvic:  
 Navya:  
 Cameron:  
@@ -144,3 +153,4 @@ Cameron:
 * Google Speech-to-Text: https://weston.ruter.net/2009/12/12/google-tts/
 * Indix API: https://developer.indix.com/docs
 * Google Volley: https://developer.android.com/training/volley/index.html
+* https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
