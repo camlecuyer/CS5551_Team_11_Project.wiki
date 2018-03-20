@@ -113,6 +113,9 @@ In unity, for the product to be displayed, I have used a currency note as a mark
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/marker_shirt.png)
 
 ### Navya:  
+This screen shot displays the current weather basing on location.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204940.jpg)
 ### Cameron:  
 This is a screenshot of testing being done, and failing, on the static database's getItem function
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Fail.jpg)
