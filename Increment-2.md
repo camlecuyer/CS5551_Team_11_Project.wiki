@@ -56,7 +56,7 @@ This is the burndown chart for Milestone 3
 
 # 4. Increment 2 Report
 * Each team member submitted what they had completed and the APIs/services they used
-* Ruthvic created some of the UML diagrams and mock ups, Cameron created other mock ups
+* Ruthvic created some of the UML diagrams and Mock ups, Cameron created other Mock Ups
 
 ## 1. Existing Services/REST API
 * https://www.faceplusplus.com/body-outlining/#demo
@@ -113,9 +113,30 @@ In unity, for the product to be displayed, I have used a currency note as a mark
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/marker_shirt.png)
 
 ### Navya:  
-This screen shot displays the current weather basing on location.
+WEATHER APP THAT DISPLAYS CURRENT WEATHER
 
+# WINTER
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204936.jpg)
+
+# SPRING
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204940.jpg)
+
+# SUMMER
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204943.jpg)
+
+# FALL
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204946.jpg)
+
+WEATHER APP THAT DISPLAYS CURRENT DAY WEATHER
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/WEATHER/Screenshot_2018-03-19_224430.jpg)
+
+FORECAST OF WEATHER APP SHOWING THE WEATHER FOR NEXT THREE DAYS
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/WEATHER/Screenshot_2018-03-19_224434.jpg)
+
+
+
 ### Cameron:  
 This is a screenshot of testing being done, and failing, on the static database's getItem function
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Fail.jpg)
@@ -143,6 +164,33 @@ Displaying the selected image
 ### Ruthvic:  
 The same screen shots are taken from the android device. So please refer to the above section
 ### Navya:  
+displays different seasons 
+
+# WINTER
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204936.jpg)
+
+# SPRING
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204940.jpg)
+
+# SUMMER
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204943.jpg)
+
+# FALL
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/Screenshot_2018-03-19_204946.jpg)
+
+WEATHER APP THAT DISPLAYS CURRENT DAY WEATHER
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/WEATHER/Screenshot_2018-03-19_224430.jpg)
+
+FORECAST OF WEATHER APP SHOWING THE WEATHER FOR NEXT THREE DAYS
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/WEATHER/Screenshot_2018-03-19_224434.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/increment2/WEATHER/Screenshot_2018-03-19_224441.jpg)
 ### Cameron:  
 This is screenshot of the shopping activity, which will allow the user to enter in a search term, and then sort it if they choose to  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20on%20start.jpg)
@@ -174,6 +222,13 @@ Currently the User can:
 * Build and export it to android device
 * Create a simple android home page from which the user has to navigate from activity to scene
 ### Navya:  
+* created weather app.
+* According to the weather app it generates current weather as output.
+* Basing on the weather the user will get suggestion of products which are preferable according to that weather.
+* working on database that links the weather app to the shopping app.
+* working on integrating weather app with the other modules of the project.
+* also created simple weather app that displays the current weather conditions in that particular loaction, so that basing on that output user will get more appropriate suggestions.
+* working on integrating season and weather app.
 ### Cameron:  
 * Gathered data and created a static database
 * Implemented searching for an item by text
