@@ -187,7 +187,9 @@ Currently the User can:
 * Unity button to take a screenshot of the camera view
 * store the tweets count in mongo db
 
-### Navya:  
+### Navya: 
+* build season app which gives the current season as output which allows user to choose products based on season and weather conditions.
+ 
 ### Cameron:  
 * None for Increment 2
 
