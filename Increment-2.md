@@ -7,10 +7,10 @@
 
 # 2. Project Goal:
 ## Motivation: 
-Develop an application that makes use of augmented reality to assist user with shopping for furniture.
+Develop an application that makes use of augmented reality to assist a user with shopping for furniture.
 
 ## Significance:
-Our application will be be different from others, in that, it will allow users to select items, not just use pre-built models.
+Our application will be different from others, in that, it will allow users to select items, not just use pre-built models.
 
 ## Objectives:
 * Develop a mobile application that can assist users shopping for furniture
