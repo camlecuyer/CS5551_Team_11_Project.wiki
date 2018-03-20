@@ -163,32 +163,32 @@ Currently the User can:
 1. Upload the Image from the gallery for the analysis
 1. Use the analysis to shop or move to shopping without the analysis. (In progress)
 1. Get the analysis of the selected image.  
-Ruthvic:
+### Ruthvic:
 * Create a database in Vuforia with the 3d objects
 * Link the database to unity assests, and build the scene
 * Integrate AR camera instead of the default camera and set the image properties
 * Create a marker and add it to scene and change the camera preferences and image transform
 * Build and export it to android device
 * Create a simple android home page from which the user has to navigate from activity to scene
-Navya:  
-Cameron:  
+### Navya:  
+### Cameron:  
 * Gathered data and created a static database
 * Implemented searching for an item by text
 * Implemented selecting an item
 * Implemented displaying results
 * Found an API for searching for clothing, that can also search for furniture
 ### **Work to be Completed**  
-Sneha:  
+### Sneha:  
 1. Share the image analysis data to the Shopping Activity.  
 2. Add User preference (if time permits).  
 
-Ruthvic:  
+### Ruthvic:  
 * Navigate from unity to android 
 * Unity button to take a screenshot of the camera view
 * store the tweets count in mongo db
 
-Navya:  
-Cameron:  
+### Navya:  
+### Cameron:  
 * None for Increment 2
 
 # 5. Bibliography
