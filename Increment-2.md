@@ -161,7 +161,9 @@ Cameron:
 * Implemented displaying results
 * Found an API for searching for clothing, that can also search for furniture
 ### **Work to be Completed**  
-Sneha:  1. Share the image analysis data to the Shopping Activity. 2. Add User preference (if time permits).
+Sneha:  
+1. Share the image analysis data to the Shopping Activity.  
+2. Add User preference (if time permits).
 Ruthvic:  
 Navya:  
 Cameron:  
