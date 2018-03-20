@@ -102,6 +102,16 @@ Home Page for the Image activity. Here the different buttons are used for differ
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/ImageActivityPage.png)  
 
 Ruthvic:  
+Screen shot of android home page from which unity scene is called. The floating button is used to call the AR camera
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/Android_homePage.png)
+
+This navigates from android activity to unity scene, and initializes AR camera
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/Unity_load.png)
+
+In unity, for the product to be displayed, I have used a currency note as a marker. Also used human body as a marker to project the 3d image of a shirt on to the body.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/marker_shirt.png)
+
 Navya:  
 Cameron:  
 This is a screenshot of testing being done, and failing, on the static database's getItem function
@@ -128,6 +138,7 @@ Displaying the selected image
 
 
 Ruthvic:  
+The same screen shots are taken from the android device. So please refer to the above section
 Navya:  
 Cameron:  
 This is screenshot of the shopping activity, which will allow the user to enter in a search term, and then sort it if they choose to  
@@ -152,7 +163,13 @@ Currently the User can:
 1. Upload the Image from the gallery for the analysis
 1. Use the analysis to shop or move to shopping without the analysis. (In progress)
 1. Get the analysis of the selected image.  
-Ruthvic:  
+Ruthvic:
+* Create a database in Vuforia with the 3d objects
+* Link the database to unity assests, and build the scene
+* Integrate AR camera instead of the default camera and set the image properties
+* Create a marker and add it to scene and change the camera preferences and image transform
+* Build and export it to android device
+* Create a simple android home page from which the user has to navigate from activity to scene
 Navya:  
 Cameron:  
 * Gathered data and created a static database
@@ -164,7 +181,12 @@ Cameron:
 Sneha:  
 1. Share the image analysis data to the Shopping Activity.  
 2. Add User preference (if time permits).  
+
 Ruthvic:  
+* Navigate from unity to android 
+* Unity button to take a screenshot of the camera view
+* store the tweets count in mongo db
+
 Navya:  
 Cameron:  
 * None for Increment 2
@@ -183,3 +205,4 @@ Cameron:
 * Indix API: https://developer.indix.com/docs
 * Google Volley: https://developer.android.com/training/volley/index.html
 * Microsoft Azure: https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
+* Unity tutorials : https://docs.unity3d.com
