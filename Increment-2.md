@@ -151,7 +151,7 @@ Currently the User can:
 1. Take a picture for the image analysis
 1. Upload the Image from the gallery for the analysis
 1. Use the analysis to shop or move to shopping without the analysis. (In progress)
-1. Get the analysis of the selected image.
+1. Get the analysis of the selected image.  
 Ruthvic:  
 Navya:  
 Cameron:  
@@ -163,7 +163,7 @@ Cameron:
 ### **Work to be Completed**  
 Sneha:  
 1. Share the image analysis data to the Shopping Activity.  
-2. Add User preference (if time permits).
+2. Add User preference (if time permits).  
 Ruthvic:  
 Navya:  
 Cameron:  
