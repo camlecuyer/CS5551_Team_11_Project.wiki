@@ -56,7 +56,7 @@ This is the burndown chart for Milestone 3
 
 # 4. Increment 2 Report
 * Each team member submitted what they had completed and the APIs/services they used
-* Ruthvic created some of the UML diagrams and Mock ups, Cameron created other Mock Ups
+* Ruthvic created some of the UML diagrams and mock ups, Cameron created other mock ups
 
 ## 1. Existing Services/REST API
 * https://www.faceplusplus.com/body-outlining/#demo
