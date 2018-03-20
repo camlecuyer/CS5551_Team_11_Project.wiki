@@ -101,7 +101,7 @@ Home Page for the Image activity. Here the different buttons are used for differ
 * The shop button allows user to use the analysis in shopping.  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/ImageActivityPage.png)  
 
-Ruthvic:  
+### Ruthvic:  
 Screen shot of android home page from which unity scene is called. The floating button is used to call the AR camera
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/Android_homePage.png)
 
@@ -112,8 +112,8 @@ In unity, for the product to be displayed, I have used a currency note as a mark
 
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/marker_shirt.png)
 
-Navya:  
-Cameron:  
+### Navya:  
+### Cameron:  
 This is a screenshot of testing being done, and failing, on the static database's getItem function
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Testing%20Screenshots/DB%20GetItems%20Fail.jpg)
 
@@ -137,10 +137,10 @@ Displaying the selected image
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/selectedImage.png)
 
 
-Ruthvic:  
+### Ruthvic:  
 The same screen shots are taken from the android device. So please refer to the above section
-Navya:  
-Cameron:  
+### Navya:  
+### Cameron:  
 This is screenshot of the shopping activity, which will allow the user to enter in a search term, and then sort it if they choose to  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Item%20Search/Shopping%20on%20start.jpg)
 
