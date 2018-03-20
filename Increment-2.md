@@ -247,6 +247,7 @@ Currently the User can:
 
 ### Navya: 
 * build season app which gives the current season as output which allows user to choose products based on season and weather conditions.
+* build weather app that displays current weather of that particular location.
  
 ### Cameron:  
 * None for Increment 2
