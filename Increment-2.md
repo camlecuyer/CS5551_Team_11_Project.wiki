@@ -65,6 +65,7 @@ This is the burndown chart for Milestone 3
 * https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
 * Google Network Framework - Volley for Android
 * Indix Product Search API
+* https://github.com/PhilJay/MPAndroidChart
 
 ## 2. Detail Design of Features:
 ### UI Mockups
@@ -102,8 +103,10 @@ Home Page for the Image activity. Here the different buttons are used for differ
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/ImageRecognition/ImageActivityPage.png)  
 
 ### Ruthvic:  
-Screen shot of android home page from which unity scene is called. The floating button is used to call the AR camera
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/Android_homePage.png)
+Screen shot of android home page from which unity scene is called. The floating button is used to call the AR camera.
+This page displays the trending statistics collected from the social media - twitter in this case.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/Android_Pie.png)
 
 This navigates from android activity to unity scene, and initializes AR camera
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Unity/Unity_load.png)
@@ -221,6 +224,9 @@ Currently the User can:
 * Create a marker and add it to scene and change the camera preferences and image transform
 * Build and export it to android device
 * Create a simple android home page from which the user has to navigate from activity to scene
+* Collect tweets using twitter4j and run word count program on it
+* Build a pie chart based on the tweet results and trending hash tags
+
 ### Navya:  
 * created weather app.
 * According to the weather app it generates current weather as output.
