@@ -101,8 +101,8 @@ Twitter Login is implemented along with the trend analysis using tweets collecti
 
 ## 5. Deployment
 ### Sneha:  
-The Login/ Registration works after integration along with the Google vision.  
-The images are included below.  
+1. The Login/ Registration works after integration along with the Google vision.  
+1. The images are included below.  
 
 
 ### Ruthvic:  
