@@ -43,6 +43,14 @@ Our application differs from others in that the user would be able to have model
 * Charts for Android
 
 ## 2. Detail Design of Features:
+### Flowchart of the App:
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Flowchart1.png)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Flowchart2.png)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Flowchart3.png)
+
+
 ### UI Mockups
 These are mock ups of login, face and BMI activity (which are no longer used, and we now have a page for image recognition), search activity, body activity (which was replaced by charts), and results activity (which is replaced with suggestions)
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Wire%20Frames%20-%20Inc%201.png)
