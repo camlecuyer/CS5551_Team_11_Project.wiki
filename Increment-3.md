@@ -66,7 +66,9 @@ This image shows the sequence diagram, also created early in the project
 
 ### Cameron:  
 
-## 4. Deployment
+## 4. Implementation
+
+## 5. Deployment
 ### Sneha:  
 
 
@@ -79,7 +81,7 @@ This image shows the sequence diagram, also created early in the project
 ### Cameron:  
 
 
-## 5. Project Management
+## 6. Project Management
 ### **Work Completed**  
 ### Sneha:  
 
