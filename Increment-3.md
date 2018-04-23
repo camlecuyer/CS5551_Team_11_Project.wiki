@@ -132,7 +132,8 @@ This image shows the sorting the results sorted by price instead of by name, and
 
 
 ### Cameron:  
-
+* Successfully integrated searching into the main app
+* Fixed a bug with searching, where the app would crash if an empty image path was passed into the image loader
 
 ### **Work to be Completed**  
 ### Sneha:  
@@ -145,7 +146,7 @@ This image shows the sorting the results sorted by price instead of by name, and
 
  
 ### Cameron:  
-
+* Adding store location with Google maps if, time allows
 
 # 5. Bibliography
 * Amazon Shopping app: https://play.google.com/store/apps/details?id=com.amazon.mShop.android.shopping&hl=en
