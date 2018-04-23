@@ -29,7 +29,16 @@ Our application differs from others in that the user would be able to have model
 * IKEA Place: Allows users to view IKEA furniture with a users smart phone by leveraging augmented reality
 
 # 3. Project Plan
+The primary objective for Increment 3 was originally to add more features to make the app more fleshed out, but due to time constraints, and issues in the previous Increment, the main task was integration and social media.
 
+## ZenHub Boards and Issues:
+Several issues were removed from the boards due to them not fitting well with the current implementation of the project, others were moved to the icebox as features that we would like to implement, but do not have time for. Issues like the store location service would be useful, but due to limits of the API, would not work properly.
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Boards.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Issues.jpg)
+
+## Burndown Chart:
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Burndown.jpg)
 
 # 4. Increment 3 Report
 * Each team member compiled and submitted the list of what they had completed and what APIs and services they each used
