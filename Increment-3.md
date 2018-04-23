@@ -13,59 +13,33 @@ Develop a mobile application that has access to augmented reality in order to as
 Our application differs from others in that the user would be able to have models generated for any piece of furniture they take a picture of, or picture they find online. Once the model is generated, the user could view how it would look in their home.
 
 ## Objectives:
-* Develop a mobile application that can assist users shopping for furniture
-* Integrate social media, like Twitter, to gather suggestions from trending brands, or friend recommendations
-* Introduce gamification features into the app to improve user retention and interaction
+* Develop an augmented reality application for smart phones, in this instance Android, that can assist users shopping online for furniture
+* Integrate social media platforms, like Twitter or Facebook, into the app so that the application can gather suggestions from the user's friend's recommendations, popular searches, and/or trending brands
 
 ## System Features:
-* Developed for mobile operating systems, i.e. Android
-* A clean and user friendly UI
-* Unobtrusive integration of social media interactions
-* Augmented reality integration to allow the user to virtually see furniture
-     1. Ability to change furniture color, time permitting
-* Searching online retail services using APIs
-     1. By searching retail store services, the user can select what they like, and the system can return suggestions related to that item
-     2. The user will be able get the location, price, and details of the what they want to buy, if the APIs give the information
-* Image recognition will allow the system to analyze an image to determine the shape and color
-* Speech-to-Text features for more options for searching, time permitting
-* Gamification features to interact more with users
-* Access to deals/coupons for better pricing, if time allows
+* Developed for smart phone operating systems, i.e. Android
+* A clean and friendly user interface
+* Clean and non-distracting integration of social media platforms, like Twitter
+* Integration of augmented reality that allows visualization of furniture that a user may want to purchase
+* Online retail searching using API services to view retailers catalogs
+* Image recognition allows the system to analyze a photo to determine the furniture's shape and color
 
 ## Related Work:
-* Amazon Shopping: Using a mobile device's camera, the app can identify what is being viewed
-* IKEA Place: Allows viewing of IKEA furniture using augmented reality
+* Amazon Shopping: Using a mobile phone's camera, the app can identify what product is being viewed without needing a static picture
+* IKEA Place: Allows users to view IKEA furniture with a users smart phone by leveraging augmented reality
 
 # 3. Project Plan
-These are the boards close to the end of increment 2, new issues were added recently that have yet to be moved, and the increment 3 issues, have not been moved to active yet
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Boards.jpg)
 
-This is the burndown chart at about 3:30 PM on March 19
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Burndown%20Chart.jpg)
 
-This is a screenshot of the closed issues at about 3:30 PM on March 19
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Completed%20Issues.jpg)
-
-This is a screenshot of the open issues at about 3:30 PM on March 19
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20Issues.jpg)
-
-This is a user story for displaying search results
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%202%20User%20story%201.jpg)
-
-This is the burndown chart for Milestone 3
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Inc%202%20Screenshots/Inc%203%20Burndown%20Chart.jpg)
-
-# 4. Increment 2 Report
-* Each team member submitted what they had completed and the APIs/services they used
-* Ruthvic created some of the UML diagrams and Mock ups, Cameron created other Mock Ups
+# 4. Increment 3 Report
+* Each team member compiled and submitted the list of what they had completed and what APIs and services they each used
+* Ruthvic and Cameron created the UML diagrams and Mock ups
 
 ## 1. Existing Services/REST API
-* https://www.faceplusplus.com/body-outlining/#demo
-* https://www.betafaceapi.com/wpa/
-* https://stackoverflow.com/questions/21698044/basic-bmi-calculator-html-javascript
-* https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
-* Google Network Framework - Volley for Android
-* Indix Product Search API
-* https://github.com/PhilJay/MPAndroidChart
+* Google Cloud Vision
+* Google Network Framework - Android's Volley Framework
+* Indix API for Product Search
+* Charts for Android
 
 ## 2. Detail Design of Features:
 ### UI Mockups
@@ -272,4 +246,5 @@ Currently the User can:
 * Indix API: https://developer.indix.com/docs
 * Google Volley: https://developer.android.com/training/volley/index.html
 * Microsoft Azure: https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
-* Unity tutorials : https://docs.unity3d.com
+* Unity tutorials: https://docs.unity3d.com
+* Charts for Android: https://github.com/PhilJay/MPAndroidChart
