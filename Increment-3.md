@@ -37,6 +37,7 @@ Our application differs from others in that the user would be able to have model
 
 ## 1. Existing Services/REST API
 * Google Cloud Vision
+* Twitter API for login
 * Google Network Framework - Android's Volley Framework
 * Indix API for Product Search
 * Charts for Android
