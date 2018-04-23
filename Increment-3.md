@@ -83,6 +83,8 @@ This image shows the sequence diagram, also created early in the project
 ### Navya:  
 
 ### Cameron:  
+* Tested that the search functionality still worked when integrated into the whole app
+* No other testing was done other than what was done in Increment 2
 
 ## 4. Implementation
 
@@ -97,7 +99,26 @@ This image shows the sequence diagram, also created early in the project
 
 
 ### Cameron:  
+The search portion of the app with integration into the whole app
 
+These images show the login page and Twitter login, these were mainly handled by Sneha
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Login%20Screenshot.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Twitter%20Login%20Screenshot.jpg)
+
+Next is the image recognition page also handled by Sneha, the Skip button allows the user to move straight to the search page with taking a picture
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Image%20Rec%20Screenshot.jpg)
+
+The search page:  
+First is the page when first navigated to, the next image shows what the page looks like after searching for an item
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Search%20Screenshot.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Search%20Screenshot%20after%20search.jpg)
+
+This image shows the sorting the results sorted by price instead of by name, and the one below shows what it looks like when the user selects one of the items
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Search%20Screenshot%20sorted.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Furniture%20search%20price%20sort%20with%20selected.jpg)
 
 ## 6. Project Management
 ### **Work Completed**  
