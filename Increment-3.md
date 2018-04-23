@@ -77,6 +77,9 @@ This image shows the sequence diagram, also created early in the project
 
 ## 3. Testing
 ### Sneha:   
+1. Tested the login/ Registration using Firebase.   
+1. Tested the Twitter Login.  
+1. Tested the Google vision after integration, everything works as expected.  
 
 ### Ruthvic:  
 
@@ -94,9 +97,12 @@ Mobile development and deploying is done with Android Studio, the Android applic
 Augmented reality is done using Unity 3D engine for game development
 
 * Social Media  
+Twitter Login is implemented along with the trend analysis using tweets collection.
 
 ## 5. Deployment
 ### Sneha:  
+The Login/ Registration works after integration along with the Google vision.  
+The images are included below.  
 
 
 ### Ruthvic:  
@@ -130,6 +136,8 @@ This image shows the sorting the results sorted by price instead of by name, and
 ## 6. Project Management
 ### **Work Completed**  
 ### Sneha:  
+1. Successful integration with other functionalities.  
+1. Minor bug fixes, which occurred due to integration.  
 
 
 ### Ruthvic:
@@ -144,7 +152,8 @@ This image shows the sorting the results sorted by price instead of by name, and
 
 ### **Work to be Completed**  
 ### Sneha:  
-
+1. Making the UI more appealing.  
+1. Image analysis description handling.  
 
 ### Ruthvic:  
 
