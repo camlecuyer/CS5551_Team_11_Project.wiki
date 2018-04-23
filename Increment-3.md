@@ -61,18 +61,18 @@ Several issues were removed from the boards due to them not fitting well with th
 
 
 ### UI Mockups
-These are mock ups of login, face and BMI activity (which are no longer used, and we now have a page for image recognition), search activity, body activity (which was replaced by charts), and results activity (which is replaced with suggestions)
+These are mock ups of login, face and BMI activity (which are no longer used, and we now have a page for image recognition), search activity, body activity (which was replaced by charts), and results activity (which is replaced with suggestions)  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Wire%20Frames%20-%20Inc%201.png)
 
-This image was created by Ruthvic during Increment 1 to display what the graphs may look like
+This image was created by Ruthvic during Increment 1 to display what the graphs may look like  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Wire_Frames/Stats.JPG)
 
 ### UML
-Ruthvic created the UML diagrams
-This image shows the class diagram, this image was created early in the project
+Ruthvic created the UML diagrams  
+This image shows the class diagram, this image was created early in the project  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/shopping_class.jpg)
 
-This image shows the sequence diagram, also created early in the project
+This image shows the sequence diagram, also created early in the project  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/UML/Shopping_seq.jpg)
 
 ## 3. Testing
@@ -99,23 +99,23 @@ This image shows the sequence diagram, also created early in the project
 
 
 ### Cameron:  
-The search portion of the app with integration into the whole app
+The search portion of the app with integration into the whole app  
 
-These images show the login page and Twitter login, these were mainly handled by Sneha
+These images show the login page and Twitter login, these were mainly handled by Sneha  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Login%20Screenshot.jpg)
 
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Twitter%20Login%20Screenshot.jpg)
 
-Next is the image recognition page also handled by Sneha, the Skip button allows the user to move straight to the search page with taking a picture
+Next is the image recognition page also handled by Sneha, the Skip button allows the user to move straight to the search page with taking a picture  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Image%20Rec%20Screenshot.jpg)
 
 The search page:  
-First is the page when first navigated to, the next image shows what the page looks like after searching for an item
+First is the page when first navigated to, the next image shows what the page looks like after searching for an item  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Search%20Screenshot.jpg)
 
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Search%20Screenshot%20after%20search.jpg)
 
-This image shows the sorting the results sorted by price instead of by name, and the one below shows what it looks like when the user selects one of the items
+This image shows the sorting the results sorted by price instead of by name, and the one below shows what it looks like when the user selects one of the items  
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Search%20Screenshot%20sorted.jpg)
 
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Furniture%20search%20price%20sort%20with%20selected.jpg)
