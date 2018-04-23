@@ -121,3 +121,9 @@ This image shows the sequence diagram, also created early in the project
 * Microsoft Azure: https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
 * Unity tutorials: https://docs.unity3d.com
 * Charts for Android: https://github.com/PhilJay/MPAndroidChart
+* https://stackoverflow.com/questions/45500934/error-fix-the-version-conflict-google-services-plugin
+* http://androidkt.com/vision-api/
+* https://apps.twitter.com/
+* https://console.cloud.google.com/apis/library/vision.googleapis.com/?id=957e5f12-b03d-4788-9f56
+* https://developers.google.com/android/guides/client-auth?authuser=0
+* https://cloud.google.com/vision/docs/
