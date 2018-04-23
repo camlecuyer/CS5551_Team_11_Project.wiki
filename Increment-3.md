@@ -87,13 +87,13 @@ This image shows the sequence diagram, also created early in the project
 * No other testing was done other than what was done in Increment 2
 
 ## 4. Implementation
-* Mobile
+* Mobile  
 Mobile development and deploying is done with Android Studio, the Android application includes Google Cloud Vision for image recognition, and Google Volley for REST calls to the product search API - Indix
 
-* Augmented Reality
+* Augmented Reality  
 Augmented reality is done using Unity 3D engine for game development
 
-* Social Media
+* Social Media  
 
 ## 5. Deployment
 ### Sneha:  
