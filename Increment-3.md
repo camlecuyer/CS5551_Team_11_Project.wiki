@@ -82,6 +82,9 @@ This image shows the sequence diagram, also created early in the project
 1. Tested the Google vision after integration, everything works as expected.  
 
 ### Ruthvic:  
+* Tested the trends activity after integration and also the navigation from trends to home page
+* Tested AR activity launch from Shopping Activity after integration
+* Tested the unity scene with new markers and furniture images
 
 ### Navya:  
 
@@ -106,7 +109,10 @@ Twitter Login is implemented along with the trend analysis using tweets collecti
 
 
 ### Ruthvic:  
-
+* Developed and integrated the "trends" activity 
+* Added mongoDB dependency jars and charts dependency to the integrated app
+* Developed new unity scenes with latest markers and updated image database with furniture
+* Created navigation from shopping activity to Unity Scene 
 
 ### Navya:  
 
