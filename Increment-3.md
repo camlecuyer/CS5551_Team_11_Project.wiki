@@ -97,10 +97,13 @@ This image shows the sequence diagram, also created early in the project
 Mobile development and deploying is done with Android Studio, the Android application includes Google Cloud Vision for image recognition, and Google Volley for REST calls to the product search API - Indix
 
 * Augmented Reality  
-Augmented reality is done using Unity 3D engine for game development
+1. Augmented reality is done using Unity 3D engine for game development
+1. Vuforia database for the image storage and mapping on to markers
 
 * Social Media  
-Twitter Login is implemented along with the trend analysis using tweets collection.
+1. Twitter Login is implemented using twitter Oauth
+1. collected tweets and stored the hashtags count in MongoDB
+1. Retrieved the values from mongoDB to display the trends using a Donut chart
 
 ## 5. Deployment
 ### Sneha:  
