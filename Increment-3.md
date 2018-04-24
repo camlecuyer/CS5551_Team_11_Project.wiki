@@ -179,6 +179,7 @@ This image shows the sorting the results sorted by price instead of by name, and
 * Added navigation from home to trends and vice-versa
 * Added navigation from shopping to AR activity
 * Resolved a bug with mongo DB data extraction and added mlab latest dependency
+* Added multiple markers to single unity scene
 
 ### Navya:  
 
