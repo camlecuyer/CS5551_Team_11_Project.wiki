@@ -251,9 +251,9 @@ This image shows the sorting the results sorted by price instead of by name, and
 * Microsoft Azure: https://azure.microsoft.com/en-us/services/cognitive-services/computer-vision/
 * Unity tutorials: https://docs.unity3d.com
 * Charts for Android: https://github.com/PhilJay/MPAndroidChart
-* https://stackoverflow.com/questions/45500934/error-fix-the-version-conflict-google-services-plugin
+* Version Control conflict - https://stackoverflow.com/questions/45500934/error-fix-the-version-conflict-google-services-plugin
 * http://androidkt.com/vision-api/
-* https://apps.twitter.com/
-* https://console.cloud.google.com/apis/library/vision.googleapis.com/?id=957e5f12-b03d-4788-9f56
-* https://developers.google.com/android/guides/client-auth?authuser=0
-* https://cloud.google.com/vision/docs/
+* Twitter developer console - https://apps.twitter.com/
+* Google vision API - https://console.cloud.google.com/apis/library/vision.googleapis.com/?id=957e5f12-b03d-4788-9f56
+* Google Developer console - https://developers.google.com/android/guides/client-auth?authuser=0
+* Google Vision docs - https://cloud.google.com/vision/docs/
