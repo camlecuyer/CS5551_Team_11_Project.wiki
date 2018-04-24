@@ -117,6 +117,19 @@ Mobile development and deploying is done with Android Studio, the Android applic
 * Developed new unity scenes with latest markers and updated image database with furniture
 * Created navigation from shopping activity to Unity Scene 
 
+Below are the screen shots of deployment
+
+Home page showing the button to navigate to Trends page
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Home_to_trends.JPG)
+
+Trends activity page
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/trends.JPG)
+
+Shopping page with camera button to navigate to Unity scene
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Shop_to_AR.JPG)
+
+
+
 ### Navya:  
 
 
