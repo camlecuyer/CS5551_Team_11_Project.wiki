@@ -87,6 +87,12 @@ This image shows the sequence diagram, also created early in the project
 * Tested the unity scene with new markers and furniture images
 
 ### Navya:  
+* Tested the Suggestions Activity and BMI activity.
+* Created and tested local storage for storing the results of BMI for further use of user.
+* Tested andNavigated from bmi app to google so that user can search for products or suggestions.
+
+SOCIAL MEDIA:
+* user can share his bmi results to different social media websites by using share button.
 
 ### Cameron:  
 * Tested that the search functionality still worked when integrated into the whole app
@@ -143,6 +149,35 @@ Another marker showing sofa 2 in 3D
 
 
 ### Navya:  
+
+suggestions button will take the user to recommendation section.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/about.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/h1.jpg)
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/w1.jpg)
+
+on clicking the calculate bmi button the bmi of user and suggestions will be displayed.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/result.jpg)
+
+on clicking the save button it saves the result.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/save.jpg)
+
+on clicking back button it navigates to home screen
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/abt1.jpg)
+
+the View button displays all the saved results of user
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Screenshot_2018-04-23_234741.jpg)
+
+Google button navigates the user to google so that he can search on web for more products.
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/google.jpg)
+
 
 
 ### Cameron:  
