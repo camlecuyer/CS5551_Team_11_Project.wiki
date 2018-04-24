@@ -257,3 +257,4 @@ This image shows the sorting the results sorted by price instead of by name, and
 * Google vision API - https://console.cloud.google.com/apis/library/vision.googleapis.com/?id=957e5f12-b03d-4788-9f56
 * Google Developer console - https://developers.google.com/android/guides/client-auth?authuser=0
 * Google Vision docs - https://cloud.google.com/vision/docs/
+* Firebase Authentication - https://console.firebase.google.com/project/mysmartshoppingandroidapp/authentication/users
