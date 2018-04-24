@@ -186,7 +186,8 @@ This image shows the sorting the results sorted by price instead of by name, and
 1. Image analysis description handling.  
 
 ### Ruthvic:  
-
+* Improving UI appearance and navigation handling
+* Creating a button in unity that could navigate back to android
 
 ### Navya: 
 
