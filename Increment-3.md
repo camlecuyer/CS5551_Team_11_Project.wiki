@@ -133,6 +133,13 @@ Document in mmlab
 Shopping page with camera button to navigate to Unity scene
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Shop_to_AR.JPG)
 
+Once unity scene is launched, we test the app with different markers whose output is shown below
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/sofa1.png)
+
+Another marker showing sofa 2 in 3D 
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/sofa2.png)
 
 
 ### Navya:  
