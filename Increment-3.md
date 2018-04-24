@@ -176,7 +176,7 @@ the View button displays all the saved results of user
 
 Google button navigates the user to google so that he can search on web for more products.
 
-![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/google.jpg)
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/regoogle.jpg)
 
 
 
