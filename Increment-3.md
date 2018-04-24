@@ -123,7 +123,12 @@ Home page showing the button to navigate to Trends page
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Home_to_trends.JPG)
 
 Trends activity page
+
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/trends.JPG)
+
+Document in mmlab
+
+![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/mlab_doc.JPG)
 
 Shopping page with camera button to navigate to Unity scene
 ![](https://github.com/camlecuyer/CS5551_Team_11_Project/blob/master/Documentation/Increment3/Shop_to_AR.JPG)
@@ -163,7 +168,10 @@ This image shows the sorting the results sorted by price instead of by name, and
 
 
 ### Ruthvic:
-
+* Integrated trends activity to main app
+* Added navigation from home to trends and vice-versa
+* Added navigation from shopping to AR activity
+* Resolved a bug with mongo DB data extraction and added mlab latest dependency
 
 ### Navya:  
 
